@@ -137,5 +137,5 @@ PubkeyAcceptedAlgorithms ssh-ed25519
 HostKeyAlgorithms ssh-ed25519
 PermitUserRC no
 
-# Change this to your user name
+# Change this to your user name (not root)
 AllowUsers username
